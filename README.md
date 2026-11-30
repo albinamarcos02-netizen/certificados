@@ -3,6 +3,11 @@
 Repositorio con los certificados y capacitaciones completadas.
 
 ---
+## Título de grado
+| Título | Institución | Documento |
+|-------|------------|-------------|
+| Ingeniero Industrial | Facultad de Ingeniería — UNLP (2026) | [Ver título](./titulo-ingeniero-industrial-unlp.pdf) |
+
 ## Practicas Profesionales Supervisadas
 | Proyecto | Institución | Certificado |
 |-------|------------|-------------|
@@ -33,4 +38,4 @@ Repositorio con los certificados y capacitaciones completadas.
 
 ---
 
-*Última actualización: mayo 2026*
+*Última actualización: noviembre 2026*
